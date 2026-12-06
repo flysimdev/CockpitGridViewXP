@@ -56,6 +56,10 @@ flybys, cranes, sweeps, wingtip and tail cameras, telephoto shots) plus your own
 cockpit shots, with smooth sound at every cut. Perfect for videos, screenshots or just watching
 the cruise.
 
+<div align="center">
+<img src="images/cinematic.png" alt="The Cinematic tab of CockpitGridViewXP" width="520">
+</div>
+
 🚫 **No double presses.** CockpitGridViewXP can block X-Plane's own command on the same joystick
 button, so a hat that used to look around now does only one thing.
 
